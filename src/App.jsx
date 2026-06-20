@@ -66,7 +66,7 @@ WeatherDetails.propTypes={
 }
 
 function App() {
-   let api_key="a05abddbf19d852cfb665eded23d0785";
+   let api_key=import.meta.env.VITE_WEATHER_API_KEY;
    const[text,setText]=useState("chennai");
   const[icon, setIcon]=useState(clearIcon);
    const[temp, setTemp]=useState(0);
