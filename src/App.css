@@ -147,3 +147,43 @@ body{
     font-weight: 400;
     text-align: center;
 }
+
+@media (max-width: 480px){
+
+    .container{
+        width:95%;
+        padding:15px;
+    }
+
+    .temp{
+        font-size:30px;
+    }
+
+    .location{
+        font-size:32px;
+    }
+
+    .country{
+        font-size:16px;
+    }
+
+    .image img{
+        width:120px;
+        height:120px;
+    }
+
+    .data-container{
+        gap:10px;
+    }
+
+    .icon{
+        width:40px;
+        height:40px;
+    }
+
+    .city-not-found,
+    .loading-message,
+    .error-message{
+        font-size:20px;
+    }
+}
